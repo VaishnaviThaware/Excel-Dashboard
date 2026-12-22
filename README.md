@@ -6,7 +6,7 @@ I built this project to practice what I learned in the dashboard course by Satis
 
 ## 🖼️ Dashboard Preview
 
-![Super Store Sales Dashboard](dashboard.png)
+![Super Store Sales Dashboard](Dashboard.png)
 
 ## 📌 Key Numbers
 
